@@ -1,4 +1,8 @@
-﻿# QuadraticEquation — Giai Phuong Trinh Bac 2 (C#)
+# QuadraticEquation — Giai Phuong Trinh Bac 2 (C#)
+
+[![GitHub](https://img.shields.io/badge/GitHub-QuadraticEquation-blue?logo=github)](https://github.com/phmthnh/QuadraticEquation)
+
+🔗 **Repo:** https://github.com/phmthnh/QuadraticEquation
 
 Ung dung console C# giai va bien luan phuong trinh bac 2: **ax² + bx + c = 0**
 
